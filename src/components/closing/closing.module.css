@@ -1,0 +1,48 @@
+.scene { background: #4a120c; color: #6c110d }
+
+.layout { width: 100%; min-height: 100svh; display: grid; justify-items: center }
+
+.copy {
+  width: 34%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(8px, 1.7svh, 20px);
+  padding: 17svh 0 5svh;
+  font-size: clamp(1rem, 2.5svh, 1.9rem);
+  line-height: 1.26;
+}
+
+.title { font-size: clamp(2.8rem, 9svh, 6.4rem); font-style: italic; line-height: 1; color: #710e0c }
+.divider { width: min(260px, 60%); color: #8a4a1c }
+.copy strong, .copy address span { display: block }
+.copy strong { font-size: 1.3em }
+
+.actions { display: grid; justify-items: center; gap: 4px }
+.actions a { display: inline-flex; align-items: center; min-height: 44px; padding-inline: 12px; color: inherit; font-size: max(.82em, 15px); text-underline-offset: 4px }
+
+.drape { position: absolute; top: -1%; left: -1vw; width: 15.5vw; height: 104%; transform-origin: 20% 0; animation: sway 7s ease-in-out infinite alternate; pointer-events: none }
+.mirrored { position: absolute; inset: 0; transform: scaleX(-1); pointer-events: none }
+.mirrored .drape { animation-duration: 8.5s; animation-delay: -3s }
+
+@keyframes sway {
+  from { transform: skewX(0deg) scaleX(1) }
+  to { transform: skewX(-1.6deg) scaleX(1.07) }
+}
+
+.replay { position: absolute; right: 20px; bottom: 20px; width: 46px; height: 46px; display: grid; place-items: center; border: 1px solid #ffe4afaa; border-radius: 50%; background: #3e0b06bd; color: wheat }
+
+@media (max-aspect-ratio: 11/10) {
+  /* The countdown moves above the paper panel, inside the arch. */
+  .layout { grid-template-rows: 37fr 63fr }
+  .copy { position: static; grid-row: 2; width: 66%; padding: 7svh 0 max(3svh, env(safe-area-inset-bottom)); justify-content: space-evenly; font-size: clamp(1rem, 4.2vw, 1.7rem) }
+  .title { font-size: clamp(2.6rem, 12vw, 5.6rem) }
+  .countdown { position: absolute; top: 12%; left: 50%; width: 58%; translate: -50%; color: #ffe5ac; text-shadow: 0 1px 3px #2d0b02, 0 0 12px #351107 }
+  .drape { left: -9vw; width: 27vw }
+  .replay { right: 10px; bottom: 14px }
+}
+
+@media (max-height: 530px) and (orientation: landscape) {
+  .copy { padding-block: 100px 40px }
+}

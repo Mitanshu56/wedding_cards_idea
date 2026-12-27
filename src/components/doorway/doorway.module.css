@@ -1,0 +1,83 @@
+.scene { display: block; background: #8a3019 }
+
+.stage {
+  --unit: calc(100svh / 1200);
+  width: 100%;
+  height: 100svh;
+  overflow: clip;
+  perspective: calc(1000 * var(--unit));
+}
+
+/* Default values are the final frame, so it also works without scripts. */
+.world {
+  --camera: 0;
+  --couple: 20;
+  --sway: 0;
+  --couple-opacity: 1;
+  position: relative;
+  left: 50%;
+  width: calc(2400 * var(--unit));
+  height: calc(1200 * var(--unit));
+  margin-left: calc(-1200 * var(--unit));
+  transform-style: preserve-3d;
+  transform: translateZ(calc(var(--camera) * var(--unit)));
+}
+
+.world > * { position: absolute; backface-visibility: visible }
+
+.facade { inset: 0; width: 100%; height: 100% }
+
+.courtyard, .arch, .ceiling, .floor { left: calc(1000 * var(--unit)); width: calc(400 * var(--unit)) }
+
+.courtyard {
+  left: calc(300 * var(--unit));
+  top: calc(-230 * var(--unit));
+  width: calc(1800 * var(--unit));
+  height: calc(1500 * var(--unit));
+  transform: translateZ(calc(-1350 * var(--unit)));
+}
+
+.arch { top: calc(330 * var(--unit)); height: calc(710 * var(--unit)); transform: translateZ(calc(-900 * var(--unit))) }
+
+.wall {
+  top: calc(330 * var(--unit));
+  width: calc(900 * var(--unit));
+  height: calc(710 * var(--unit));
+  transform-origin: 0 0;
+  transform: rotateY(90deg);
+  background:
+    repeating-linear-gradient(90deg, #fff1dc 0 calc(5 * var(--unit)), transparent 0 calc(30 * var(--unit))) 0 82% / 100% calc(14 * var(--unit)) no-repeat,
+    linear-gradient(90deg, #00000059, transparent 45%, #ffe2a835),
+    linear-gradient(#f0cd98 80%, #a5432a 0);
+}
+.leftWall { left: calc(1000 * var(--unit)) }
+.rightWall { left: calc(1400 * var(--unit)) }
+
+.ceiling, .floor { height: calc(900 * var(--unit)); transform-origin: 0 0; transform: rotateX(-90deg) }
+.ceiling { top: calc(330 * var(--unit)); background: repeating-linear-gradient(#4f2511 0 calc(46 * var(--unit)), #8f5a34 0 calc(120 * var(--unit))) }
+.floor {
+  top: calc(1040 * var(--unit));
+  background:
+    linear-gradient(#00000040, transparent 50%, #ffdf9a40),
+    repeating-linear-gradient(#0000 0 calc(96 * var(--unit)), #7d3a22 0 calc(100 * var(--unit))),
+    repeating-linear-gradient(90deg, #b5633d 0 calc(96 * var(--unit)), #7d3a22 0 calc(100 * var(--unit)));
+}
+
+.door { top: calc(330 * var(--unit)); width: calc(200 * var(--unit)); height: calc(710 * var(--unit)) }
+.leftDoor { left: calc(1000 * var(--unit)); transform-origin: 0 50%; transform: rotateY(66deg) }
+.rightDoor { left: calc(1200 * var(--unit)); transform-origin: 100% 50%; transform: rotateY(-66deg) }
+
+.couple {
+  left: calc(1025 * var(--unit));
+  top: calc(475 * var(--unit));
+  width: calc(350 * var(--unit));
+  height: calc(583 * var(--unit));
+  opacity: var(--couple-opacity);
+  transform: translate3d(calc(var(--sway) * var(--unit)), 0, calc(var(--couple) * var(--unit)));
+}
+
+@media (scripting: enabled) and (prefers-reduced-motion: no-preference) {
+  .scene { height: 295svh; overflow: visible }
+  .stage { position: sticky; top: 0 }
+  .world { --camera: 1150; --couple: 760; --couple-opacity: 0 }
+}

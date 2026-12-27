@@ -1,0 +1,17 @@
+.clock { display: flex; margin: 0; font-variant-numeric: tabular-nums lining-nums }
+.clock div { display: flex; flex-direction: column-reverse; min-width: clamp(74px, 12svh, 128px); padding-inline: .3em }
+.clock div + div { border-left: 1px solid #ab632770 }
+.clock dt { font: 600 clamp(12px, 1.6svh, 16px)/1.3 var(--label); letter-spacing: .09em; text-transform: uppercase }
+.clock dd { margin: 0; font-size: clamp(2rem, 5svh, 3.4rem); line-height: 1.1 }
+.finished { font-style: italic; text-wrap: balance }
+
+@media (max-aspect-ratio: 11/10) {
+  .clock { display: grid; grid-template-columns: repeat(3, auto); row-gap: 1.2svh }
+  .clock div { min-width: 0; padding-inline: .2em }
+  .clock div:first-child { grid-column: 1 / -1 }
+  .clock div:first-child dd { font-size: clamp(3rem, 13vw, 6rem); line-height: 1 }
+  .clock div:nth-child(2) { border: 0 }
+  .clock div + div { border-color: #ffdda261 }
+  .clock dd { font-size: clamp(1.4rem, 6vw, 2.8rem) }
+  .clock dt { letter-spacing: 0 }
+}

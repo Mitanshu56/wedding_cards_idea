@@ -1,0 +1,76 @@
+.scene { display: block; background: #3f94c8; color: var(--cream-hero) }
+
+.stage { position: relative; width: 100%; height: 100svh; overflow: clip }
+
+.sky { position: absolute; inset: 0 0 -12% }
+.sky img { object-fit: cover }
+
+.names { position: absolute; inset: 9svh 0 auto }
+.sign { text-shadow: 0 2px 14px #0d3f66b0, 0 0 2px #0d3f66 }
+
+.names h1 {
+  font-size: clamp(42px, min(13.4vw, 12svh), 112px);
+  line-height: 1;
+  letter-spacing: .045em;
+  text-transform: uppercase;
+}
+
+.names small, .names p {
+  display: block;
+  margin: 2.4svh 0;
+  font: 600 clamp(12px, 1.5svh, 15px)/1.3 var(--label);
+  letter-spacing: .22em;
+  text-transform: uppercase;
+}
+
+.palace {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: 54svh;
+  max-width: 100vw;
+  height: auto;
+  translate: -50%;
+}
+
+.tree { position: absolute; bottom: 0; left: -7vw; width: min(33vw, 56svh); height: auto }
+.mirrored { position: absolute; inset: 0; transform: scaleX(-1); pointer-events: none }
+
+.hedge { position: absolute; bottom: -11vw; left: 0; width: 100%; height: auto }
+
+.kite { position: absolute; width: clamp(38px, 5vw, 84px); height: auto; animation: drift 9s ease-in-out infinite alternate }
+.red { top: 13%; left: 13% }
+.gold { top: 9%; right: 21%; scale: .7; animation-duration: 11s }
+.green { top: 41%; right: 9%; scale: .85; animation-duration: 13s }
+
+@keyframes drift {
+  from { transform: translate(0, 0) rotate(-9deg) }
+  to { transform: translate(3vw, -4svh) rotate(12deg) }
+}
+
+/* The scroll film. The first frame is set here so nothing jumps before scripts load. */
+@media (scripting: enabled) and (prefers-reduced-motion: no-preference) {
+  .scene { height: 270svh; overflow: visible }
+  .stage { position: sticky; top: 0 }
+  .names { inset: 29svh 0 auto }
+  .sign { transform-origin: 50% 55%; animation: settle 4.25s .08s backwards }
+  .palace { width: 132svh; transform: translateY(calc(100% - 10svh)) }
+  .tree { transform: translateY(125%) }
+  .hedge { transform: translateY(110%) }
+}
+
+@keyframes settle {
+  0% { transform: translateY(clamp(13px, 3.4svh, 40px)) rotate(-3.1deg); animation-timing-function: cubic-bezier(.35, 0, .56, 1) }
+  15% { transform: translateY(clamp(17px, 4.15svh, 49px)) rotate(-3.55deg); animation-timing-function: cubic-bezier(.32, 0, .21, 1) }
+  100% { transform: none }
+}
+
+@media (max-width: 767px) and (orientation: portrait) {
+  .tree { left: -24vw; width: 62vw }
+
+  @media (scripting: enabled) and (prefers-reduced-motion: no-preference) {
+    .scene { height: 200svh }
+    .names { inset: 34svh 0 auto }
+    .palace { width: 122vw; max-width: none }
+  }
+}
