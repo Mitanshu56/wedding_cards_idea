@@ -1,6 +1,45 @@
 {
   "version": "0.0.1",
   "configurations": [
-    { "name": "wedding", "runtimeExecutable": "npm", "runtimeArgs": ["run", "dev", "--", "--port", "3007"], "port": 3007 }
+    {
+      "name": "wedding",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "run",
+        "dev",
+        "--",
+        "--port",
+        "3007"
+      ],
+      "port": 3007
+    },
+    {
+      "name": "film-invitation",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "3009",
+        "--bind",
+        "127.0.0.1",
+        "--directory",
+        "film-invitation"
+      ],
+      "port": 3009
+    },
+    {
+      "name": "royal-invitation",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "3011",
+        "--bind",
+        "127.0.0.1",
+        "--directory",
+        "public/royal-invitation"
+      ],
+      "port": 3011
+    }
   ]
 }

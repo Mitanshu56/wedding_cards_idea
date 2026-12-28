@@ -38,14 +38,22 @@ export const invite = {
     { name: 'Wedding', date: '31 December 2026', times: ['Varmala at 7 PM', 'Phere at 8:30 PM'], note: 'Dress code · Traditional attire', theme: 'maroon', image: '/art/mandap.webp', alt: 'A mandap with marigold garlands and the sacred fire' },
     { name: 'Reception', date: '31 December 2026', times: ['10 PM, into the new year'], note: 'Dress code · Evening elegance', theme: 'ivory', image: '/art/reception.webp', alt: 'A chandelier beneath new year fireworks' },
   ] satisfies Celebration[],
-  /** SAMPLE pictures: put real photos in public/photos and change these paths. */
+  /**
+   * SAMPLE photos of models, not the couple: replace before sending to guests. Put 4:5 portraits in public/photos and change these paths.
+   * Free Unsplash licence: iKshana Productions, Sabesh Photography, Dibakar Roy, @amishthakkar, @lovearya.
+   */
   memories: [
-    { src: '/art/memory-rings.webp', alt: 'Two wedding rings' },
-    { src: '/art/memory-kites.webp', alt: 'Kites in a winter sky' },
-    { src: '/art/memory-garlands.webp', alt: 'A pair of varmala garlands' },
-    { src: '/art/memory-diamond.webp', alt: 'A Surat diamond' },
-    { src: '/art/memory-lamps.webp', alt: 'Lit clay lamps' },
-    { src: '/art/memory-lotus.webp', alt: 'A lotus at sunrise' },
+    { src: '/photos/sofa.webp', alt: 'A couple with rose garlands on a sofa' },
+    { src: '/photos/walking.webp', alt: 'A couple walking hand in hand' },
+    { src: '/photos/dupatta.webp', alt: 'A kiss on the forehead under a flying red dupatta' },
+    { src: '/photos/dancing.webp', alt: 'A couple dancing in a garden' },
+    { src: '/photos/mehndi.webp', alt: 'Joined hands with mehndi and red bangles' },
+    { src: '/photos/tree-road.webp', alt: 'A couple close together on a tree-lined road' },
+    { src: '/photos/round-window.webp', alt: 'A groom and bride by a round window' },
+    { src: '/photos/pool.webp', alt: 'A couple dancing beside a pool' },
+    { src: '/photos/bride-and-groom.webp', alt: 'A bride with the groom behind' },
+    { src: '/photos/embrace.webp', alt: 'A couple embracing in a garden' },
+    { src: '/photos/garden-wall.webp', alt: 'A couple beside a garden wall' },
   ],
   /** Host's WhatsApp number, country code first, digits only. Leave empty to hide the button. */
   whatsapp: '',

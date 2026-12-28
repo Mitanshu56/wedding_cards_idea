@@ -11,7 +11,9 @@
     "typecheck": "tsc --noEmit",
     "test": "node --test \"src/**/*.test.ts\"",
     "art": "node scripts/art/build.mjs",
-    "rsvps": "node scripts/list-rsvps.ts"
+    "rsvps": "node scripts/list-rsvps.ts",
+    "art:royal": "node scripts/art/build-journey.mjs",
+    "card": "node scripts/make-card.mjs"
   },
   "dependencies": {
     "@gsap/react": "^2.1.2",

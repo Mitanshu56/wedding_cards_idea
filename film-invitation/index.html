@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Kashish and Mihir, wedding invitation</title>
+<meta name="description" content="You are invited to the wedding of Kashish and Mihir. Thursday, 31 December 2026, Surat.">
+<meta property="og:title" content="Kashish &amp; Mihir">
+<meta property="og:description" content="Thursday, 31 December 2026, Surat. Open the doors to our wedding invitation.">
+<meta property="og:image" content="https://res.cloudinary.com/fsvloqli/video/upload/so_7.2,c_fill,w_1200,h_630,f_jpg,q_80/v1798231831/haveli.jpg">
+<link rel="icon" href="data:,">
+<meta name="theme-color" content="#f8ead6">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Imperial+Script&family=Marcellus&family=Rozha+One&family=Tiro+Devanagari+Hindi&display=swap">
+<style>
+:root{--ivory:#fbf1e2;--rani:#8f1450;--wine:#4b1230;--gold:#a8742a;--mari:#e98a15;--night:#2c1a2c;--cream:#fff0d9;--w:min(100vw,calc(100lvh*.6));--t:min(var(--w),calc(100lvh*.47))}
+*{box-sizing:border-box;margin:0;min-width:0}
+html{background:#e9d3b8}
+body{font:17px/1.55 Marcellus,"Tiro Devanagari Hindi",Georgia,serif;color:var(--wine);overflow-x:clip;-webkit-font-smoothing:antialiased}
+.stage{position:fixed;top:0;left:50%;width:var(--w);height:100lvh;transform:translateX(-50%);overflow:hidden;background:linear-gradient(#f9ebd9,#f3dcc2);box-shadow:0 0 60px rgba(75,18,48,.18)}
+.stage video,.stage canvas{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.stage canvas{pointer-events:none}
+.card{position:absolute;left:0;right:0;top:0;padding:calc(env(safe-area-inset-top) + 7svh) 26px 0;text-align:center;visibility:hidden}
+.card::before{content:"";position:absolute;inset:-6% -20% -14%;z-index:-1;background:radial-gradient(closest-side,rgba(255,246,230,.88),rgba(255,246,230,.55) 55%,transparent)}
+.card.night{color:var(--cream)}.card.night::before{background:radial-gradient(closest-side,rgba(44,20,38,.6),transparent)}
+.names{font-family:"Imperial Script","Rozha One",cursive;font-size:clamp(48px,calc(var(--t)*.185),104px);line-height:.98;color:var(--rani);padding:.08em .1em}
+.names.long{font-size:clamp(38px,calc(var(--t)*.135),80px)}
+.night .names{color:#ffd894}
+.and{display:block;font:italic 20px/1.5 Marcellus,Georgia,serif;color:var(--gold)}
+.hi{font-family:"Tiro Devanagari Hindi",serif;font-size:27px;line-height:1.5}
+.big{font-size:clamp(21px,calc(var(--t)*.07),36px);line-height:1.2;text-wrap:balance}
+.fn{font-family:"Imperial Script","Rozha One",cursive;font-size:clamp(44px,calc(var(--t)*.15),80px);line-height:1.05;color:var(--rani)}
+.night .fn{color:#ffd894}
+.small{font-size:clamp(15px,calc(var(--t)*.042),18px);text-wrap:balance}.bless .big{font-size:clamp(20px,calc(var(--t)*.055),28px)}.bless p{max-width:270px;margin-inline:auto}.bless .gap{margin-top:9px}.gap{margin-top:12px}
+.two .fn{font-size:clamp(38px,calc(var(--t)*.11),60px)}
+.hint{position:absolute;left:0;right:0;bottom:calc(env(safe-area-inset-bottom) + 13svh);text-align:center}
+.hint span{display:inline-block;padding:10px 22px;border-radius:99px;background:rgba(255,246,230,.93);color:var(--rani);box-shadow:0 6px 24px rgba(75,18,48,.22)}
+.hint i{display:block;width:1px;height:34px;margin:10px auto 0;background:var(--rani);transform-origin:top;animation:drip 1.8s infinite}
+@keyframes drip{0%{transform:scaleY(0)}55%{transform:scaleY(1);opacity:1}100%{transform:scaleY(1);opacity:0}}
+.load{position:fixed;inset:0;z-index:9;display:grid;place-content:center;justify-items:center;gap:18px;background:var(--ivory);transition:opacity .9s,visibility .9s}
+.load.done{opacity:0;visibility:hidden}
+.load b{font:400 64px/1 "Imperial Script",cursive;color:var(--rani)}
+.load u{display:block;width:150px;height:2px;background:#e7d2b4}.load s{display:block;height:100%;width:100%;background:var(--gold);transform:scaleX(0);transform-origin:left}
+.song{position:fixed;z-index:5;right:max(16px,calc(50vw - var(--w)/2 + 16px));bottom:calc(env(safe-area-inset-bottom) + 18px);width:48px;height:48px;border:0;border-radius:50%;background:rgba(255,246,230,.93);color:var(--rani);font-size:20px;box-shadow:0 4px 18px rgba(75,18,48,.25)}
+.sheet{position:relative;z-index:2;width:var(--w);margin:0 auto;text-align:center}
+.arch{display:block;width:100%;margin-bottom:-1px}
+.paper{background:var(--ivory);padding:8px 24px 72px}
+.paper section{padding:44px 0 8px}
+h2{font:400 clamp(44px,calc(var(--w)*.13),68px)/1.05 "Imperial Script","Rozha One",cursive;color:var(--rani);margin-bottom:14px}
+.toran{display:block;width:100%;height:46px;margin:34px 0 0}.paper .toran{width:calc(100% + 48px);margin-inline:-24px}
+.count{display:grid;grid-template-columns:repeat(4,1fr);gap:4px}
+.count b{display:block;font-weight:400;font-size:clamp(36px,calc(var(--w)*.11),58px);line-height:1.1;font-variant-numeric:tabular-nums;color:var(--rani)}
+.count span{font-size:15px}
+.list{text-align:left;display:grid;gap:18px}
+.list li{list-style:none;display:grid;grid-template-columns:62px 1fr;gap:16px;align-items:start}
+.list time{background:var(--rani);color:#fff6e6;border-radius:31px 31px 8px 8px;text-align:center;padding:14px 4px 8px;line-height:1.1;font-size:14px}
+.list time b{display:block;font-weight:400;font-size:26px}
+.list h3{font-weight:400;font-size:22px;line-height:1.25;color:var(--rani)}
+ul{padding:0}
+.photos{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:-24px;padding-inline:24px;scrollbar-width:none}
+.photos img{flex:0 0 74%;aspect-ratio:3/4.3;object-fit:cover;border-radius:999px 999px 14px 14px;scroll-snap-align:center}
+.photos img:only-child{margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:10px 26px;margin:14px 4px 0;border:0;border-radius:99px;background:var(--rani);color:#fff6e6;font:inherit;text-decoration:none;cursor:pointer}
+.btn.line{background:none;color:var(--rani);box-shadow:inset 0 0 0 1.5px var(--rani)}
+.btn:focus-visible,.song:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--mari);outline-offset:2px}
+form{display:grid;gap:12px;text-align:left}
+label{display:grid;gap:4px;font-size:16px}
+input,select{width:100%;min-height:52px;padding:10px 16px;font:inherit;color:inherit;background:#fffaf1;border:1px solid #d9bd94;border-radius:14px;appearance:none}
+form .btn{margin:6px 0 0}
+.end{background:var(--rani);color:#ffe9cf;padding:60px 26px calc(env(safe-area-inset-bottom) + 72px)}
+.end .names,.end .and{color:#ffd894}.end p{text-wrap:balance}
+@media(prefers-reduced-motion:reduce){.hint i{animation:none}}
+</style>
+</head>
+<body>
+<div class="load" id="load"><b id="mono"></b><u><s id="bar"></s></u></div>
+<div class="stage" id="stage"><video id="film" muted playsinline preload="auto" aria-hidden="true"></video><canvas id="petals" aria-hidden="true"></canvas></div>
+<div id="track"></div>
+<main class="sheet" id="sheet"></main>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollTrigger.min.js"></script>
+<script>
+/* ============ EDIT ONLY THIS BLOCK. Empty "" or [] = that part disappears. ============ */
+const DATA = {
+  video: "https://res.cloudinary.com/fsvloqli/video/upload/fl_original/v1798231831/haveli.mp4", // online already, keep this address
+  first:  { name: "Kashish", family: "" },
+  second: { name: "Mihir", family: "" },
+  shloka: "॥ श्री गणेशाय नमः ॥",
+  blessings: [],
+  invite: "With full hearts, we invite you to our wedding",
+  date: "2026-12-31", time: "", utcOffset: "+05:30",
+  weddingTitle: "Shubh Vivah", weddingNote: "",
+  venue: { name: "Surat", address: "", maps: "" },
+  // scene: "day" (haldi courtyard), "night" (sangeet terrace), "after" (mandap, after the wedding). Leave out to choose automatically.
+  // Example: { name: "Haldi", date: "2026-12-30", time: "10:00", place: "", dress: "" }
+  functions: [],
+  story: "", photos: [], notes: [],
+  rsvp: { whatsapp: "", by: "" },
+  music: "",
+  closing: "", hashtag: "",
+  words: { and: "and", blessings: "With the blessings of", open: "Scroll to open the doors", countdown: "Until we say yes",
+    days: "days", hours: "hours", minutes: "minutes", seconds: "seconds", functions: "The celebrations", dress: "Wear", story: "Our story", photos: "The two of us",
+    venue: "Where", directions: "Get directions", calendar: "Add to calendar", notes: "Good to know", rsvp: "Will you come?", rsvpBy: "Please reply by",
+    yourName: "Your name", answer: "Your answer", guests: "How many of you", yes: "Yes, we will be there", no: "Sorry, we can't make it", send: "Send on WhatsApp", locale: "en-IN" }
+};
+/* ============ ENGINE. Tuned for this film and for phones, change with care. ============ */
+{
+const $ = id => document.getElementById(id), W = DATA.words;
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => "&#" + c.charCodeAt(0) + ";");
+const p = (cls, s) => s ? `<p class="${cls}">${esc(s)}</p>` : "";
+const day = (d, o) => new Date(d + "T12:00:00").toLocaleDateString(W.locale, o);
+const longDay = d => d ? day(d, { weekday: "long", day: "numeric", month: "long" }) : "";
+const clock = t => t ? new Date("2000-01-01T" + t).toLocaleTimeString(W.locale, { hour: "numeric", minute: "2-digit" }) : "";
+const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
+const A = DATA.first, B = DATA.second, both = `${A.name} ${W.and} ${B.name}`;
+const order = f => (f.date || "9999") + (f.time || "");
+DATA.functions.sort((a, b) => order(a).localeCompare(order(b)));
+const nameCls = Math.max(A.name.length, B.name.length) > 9 ? "names long" : "names";
+const names = `<div class="${nameCls} write">${esc(A.name)}</div><span class="and">${esc(W.and)}</span><div class="${nameCls} write">${esc(B.name)}</div>`;
+document.title = `${both}, wedding invitation`;
+$("mono").textContent = `${[...A.name][0]} & ${[...B.name][0]}`;
+
+/* 1. cards: every scene of the film has a resting place [from, to] in seconds */
+const sceneOf = f => f.scene || (/reception|after ?party|vidaa?i|griha/i.test(f.name) ? "after"
+  : /haldi|meh[ea]?n?di|pu?o?ja|poojan|tilak|chaak|mayra|bhaat|mandap|ganesh/i.test(f.name) || (f.time && f.time < "17:00") ? "day" : "night");
+const fnHtml = (f, n) => `<div class="fn write">${esc(f.name)}</div>` + p("big", longDay(f.date)) + p("small", [clock(f.time), f.place].filter(Boolean).join(", ")) + (n > 1 ? "" : p("small", f.dress && `${W.dress}: ${f.dress}`));
+const fnCards = s => { const l = DATA.functions.filter(f => sceneOf(f) === s), n = l.length > 4 ? 2 : 1, out = [];
+  for (let i = 0; i < l.length; i += n) out.push(l.slice(i, i + n).map(f => fnHtml(f, n)).join('<div class="gap"></div>')); return { list: out, two: n > 1 }; };
+const D = fnCards("day"), N = fnCards("night"), R = fnCards("after");
+const blessed = DATA.blessings.length ? p("small", W.blessings) + DATA.blessings.map(b => p("big gap", b)).join("") : "";
+const couple = (blessed ? "" : p("small", DATA.invite)) + names + (A.family || B.family ? `<div class="gap"></div>` + p("small", A.family) + p("small", B.family) : "");
+const wedding = `<div class="fn write">${esc(DATA.weddingTitle)}</div>` + p("big", longDay(DATA.date)) + p("small", DATA.weddingNote || clock(DATA.time)) + p("small gap", DATA.venue.name);
+const SCENES = [
+  { at: [0, .25],       cards: [""] },
+  { at: [3.65, 3.95],   cards: [p("hi", DATA.shloka) + ""] },
+  { at: [6.9, 7.2],    cards: [blessed && `<div class="bless">${blessed}${p("small gap", DATA.invite)}</div>`, couple].filter(Boolean) },
+  { at: [10.17, 10.75], cards: D.list, two: D.two },
+  { at: [13.96, 15.3],  cards: N.list, two: N.two, night: 1 },
+  { at: [17.5, 17.6],   cards: [wedding, ...R.list], two: R.two, night: 1 }
+];
+const stage = $("stage"), film = { t: 0 }, HOLD = 78, PACE = 46; // screen-percent of scroll per card, and per second of film
+gsap.registerPlugin(ScrollTrigger); ScrollTrigger.config({ ignoreMobileResize: true });
+const tl = gsap.timeline({ defaults: { ease: "none" } });
+let y = 0, last = 0;
+stage.insertAdjacentHTML("beforeend", `<div class="hint" id="hint"><span>${esc(W.open)}</span><i></i></div>`);
+tl.to("#hint", { autoAlpha: 0, duration: 14 }, 4);
+SCENES.forEach((s, i) => {
+  const go = (s.at[0] - last) * PACE;
+  if (i) { tl.to(film, { t: s.at[0], duration: go }, y); y += go; }
+  last = s.at[0];
+  const hold = i ? s.cards.length * HOLD : 18;
+  if (s.cards.length) { tl.to(film, { t: s.at[1], duration: hold }, y); last = s.at[1]; }
+  if (i) s.cards.forEach((html, k) => {
+    const el = document.createElement("div"), at = y + k * HOLD, end = i === SCENES.length - 1 && k === s.cards.length - 1;
+    el.className = "card" + (s.night ? " night" : "") + (s.two ? " two" : ""); el.innerHTML = html; stage.append(el);
+    tl.set(el, { visibility: "visible" }, at - 16).fromTo(el, { opacity: 0 }, { opacity: 1, duration: 10 }, at - 16);
+    const kids = [...el.children];
+    tl.fromTo(kids, { y: 22, opacity: 0 }, { y: 0, opacity: 1, duration: 12, stagger: 2.5, ease: "power2.out" }, at - 14);
+    el.querySelectorAll(".write").forEach((n, j) => tl.fromTo(n, { clipPath: "inset(-20% 100% -20% 0%)" }, { clipPath: "inset(-20% -10% -20% 0%)", duration: 22, ease: "power1.inOut" }, at - 10 + j * 9));
+    if (!end) tl.to(el, { opacity: 0, y: -26, duration: 12 }, at + HOLD - 28).set(el, { visibility: "hidden" }, at + HOLD - 16);
+  });
+  y += hold;
+});
+const vh = () => stage.offsetHeight / 100;
+const size = () => $("track").style.height = (y + 100) * vh() + "px"; size();
+ScrollTrigger.create({ animation: tl, trigger: "#track", start: "top top", end: () => "+=" + y * vh(), scrub: calm ? true : .5 });
+let wide = innerWidth; addEventListener("resize", () => { if (innerWidth !== wide) { wide = innerWidth; size(); ScrollTrigger.refresh(); } });
+
+/* 2. film: loaded fully first, so every phone can jump to any frame */
+const v = $("film"), bar = $("bar"), loader = $("load");
+let ready = false;
+const openCard = () => { loader.classList.add("done"); ScrollTrigger.refresh(); };
+const useFilm = src => { v.src = src; v.load(); };
+v.addEventListener("loadeddata", () => { ready = true; openCard(); }, { once: true });
+(async () => {
+  try {
+    const res = await fetch(DATA.video);
+    if (!res.ok) throw new Error(`Film answered ${res.status}`);
+    const total = Number(res.headers.get("content-length")), reader = res.body.getReader(), parts = [];
+    for (let got = 0, r; !(r = await reader.read()).done;) {
+      parts.push(r.value); got += r.value.length;
+      if (total) bar.style.transform = `scaleX(${Math.min(1, got / total)})`;
+    }
+    useFilm(URL.createObjectURL(new Blob(parts, { type: "video/mp4" })));
+  } catch { useFilm(DATA.video); } // some previews block fetch but still allow a plain video
+})();
+setTimeout(openCard, 20000); // never keep a guest waiting on a slow network: the words work without the film
+// iPhones draw film frames only after the film has played once, and allow that only after a touch
+addEventListener("touchend", () => v.play().then(() => v.pause()).catch(() => {}), { once: true, passive: true });
+gsap.ticker.add(() => { if (ready && !v.seeking && Math.abs(v.currentTime - film.t) > .02) v.currentTime = film.t; });
+
+/* 3. petals over the film */
+if (!calm) {
+  const c = $("petals"), g = c.getContext("2d"), COLOURS = ["#e98a15", "#f4b63f", "#c2185b", "#f7d9c4"];
+  const petal = top => ({ x: Math.random(), y: top ? -.05 : Math.random(), r: 4 + Math.random() * 5, v: .03 + Math.random() * .05, a: Math.random() * 6.28, c: COLOURS[Math.floor(Math.random() * COLOURS.length)] });
+  const petals = Array.from({ length: 16 }, () => petal(false));
+  let w = 0, h = 0;
+  new ResizeObserver(() => {
+    const d = Math.min(devicePixelRatio, 2); w = c.clientWidth; h = c.clientHeight;
+    c.width = w * d; c.height = h * d; g.setTransform(d, 0, 0, d, 0, 0);
+  }).observe(c);
+  gsap.ticker.add((time, ms) => {
+    if ($("sheet").getBoundingClientRect().top < 0) return; // hidden behind the paper
+    g.clearRect(0, 0, w, h);
+    petals.forEach((q, i) => {
+      q.y += q.v * Math.min(ms, 50) / 1000;
+      if (q.y > 1.05) petals[i] = q = petal(true);
+      g.save(); g.translate(q.x * w + Math.sin(time * .8 + q.a) * 18, q.y * h); g.rotate(q.a + time * .6); g.scale(1, .35 + .65 * Math.abs(Math.sin(time + q.a)));
+      g.globalAlpha = .8; g.fillStyle = q.c; g.beginPath(); g.ellipse(0, 0, q.r, q.r * .6, 0, 0, 6.28); g.fill(); g.restore();
+    });
+  });
+}
+
+/* 4. song: plays only when a guest taps the button */
+if (DATA.music) {
+  const song = new Audio(DATA.music), b = document.createElement("button");
+  song.loop = true; song.preload = "none"; b.className = "song"; b.type = "button";
+  const show = () => { b.textContent = song.paused ? "♫" : "Ⅱ"; b.setAttribute("aria-label", song.paused ? "Play song" : "Pause song"); };
+  b.onclick = () => song.paused ? song.play().catch(() => {}) : song.pause();
+  song.onplay = song.onpause = show; show(); document.body.append(b);
+}
+
+/* 5. paper: everything after the film. Add new sections to this list. */
+const block = (title, html) => html ? `<section>${title ? `<h2>${esc(title)}</h2>` : ""}${html}</section>` : "";
+const link = (cls, href, text) => `<a class="${cls}" href="${esc(href)}" target="_blank" rel="noopener">${esc(text)}</a>`;
+const V = DATA.venue, wedAt = DATA.date ? new Date(`${DATA.date}T${DATA.time || "00:00"}:00${DATA.utcOffset}`) : null;
+const toran = `<svg class="toran" aria-hidden="true"><defs><pattern id="toran" width="44" height="46" patternUnits="userSpaceOnUse">
+  <path d="M0 5Q22 20 44 5" fill="none" stroke="#a8742a" stroke-width="1.5"/>
+  <path d="M22 12C13 22 15 34 22 43C29 34 31 22 22 12Z" fill="#5f7a34"/><path d="M22 14V40" stroke="#dfe3b0"/>
+  <g fill="#e98a15"><circle cy="6" r="6"/><circle cx="44" cy="6" r="6"/><circle cx="11" cy="11" r="5"/><circle cx="33" cy="11" r="5"/></g>
+  <g fill="#f6c044"><circle cy="6" r="2.5"/><circle cx="44" cy="6" r="2.5"/><circle cx="11" cy="11" r="2"/><circle cx="33" cy="11" r="2"/><circle cx="22" cy="13" r="4.5"/></g>
+  </pattern></defs><rect width="100%" height="46" fill="url(#toran)"/></svg>`;
+
+const calendarUrl = () => {
+  const plain = d => d.toISOString().replace(/[-:]|\.\d{3}/g, "");
+  const next = new Date(DATA.date + "T00:00:00Z"); next.setUTCDate(next.getUTCDate() + 1);
+  const dates = DATA.time ? `${plain(wedAt)}/${plain(new Date(+wedAt + 4 * 36e5))}` : `${DATA.date.replace(/-/g, "")}/${plain(next).slice(0, 8)}`;
+  return "https://calendar.google.com/calendar/render?" + new URLSearchParams({ action: "TEMPLATE", text: `${DATA.weddingTitle}: ${both}`, dates, location: [V.name, V.address].filter(Boolean).join(", ") });
+};
+const count = wedAt > Date.now() && `<div class="count" role="timer">${["days", "hours", "minutes", "seconds"].map(k => `<div><b id="c-${k}">0</b><span>${esc(W[k])}</span></div>`).join("")}</div>`;
+const functions = DATA.functions.length && `<ul class="list">${DATA.functions.map(f => `<li>${f.date ? `<time datetime="${esc(f.date)}"><b>${esc(day(f.date, { day: "numeric" }))}</b>${esc(day(f.date, { month: "short" }))}</time>` : "<span></span>"}<div><h3>${esc(f.name)}</h3>${p("small", [clock(f.time), f.place].filter(Boolean).join(", "))}${p("small", f.dress && `${W.dress}: ${f.dress}`)}</div></li>`).join("")}</ul>`;
+const photos = DATA.photos.length && `<div class="photos" tabindex="0">${DATA.photos.map(s => `<img src="${esc(s)}" alt="${esc(both)}" loading="lazy">`).join("")}</div>`;
+const mapsUrl = V.maps || (V.address && "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(`${V.name}, ${V.address}`));
+const venue = (V.name || V.address) && p("big", V.name) + p("small", V.address) + p("small gap", [longDay(DATA.date), clock(DATA.time)].filter(Boolean).join(", "))
+  + (mapsUrl ? link("btn", mapsUrl, W.directions) : "") + (DATA.date ? link("btn line", calendarUrl(), W.calendar) : "");
+const rsvp = DATA.rsvp.whatsapp && p("small", DATA.rsvp.by && `${W.rsvpBy} ${longDay(DATA.rsvp.by)}`) + `<form id="rsvp">
+  <label>${esc(W.yourName)}<input name="name" required maxlength="80" autocomplete="name"></label>
+  <label>${esc(W.answer)}<select name="answer"><option>${esc(W.yes)}</option><option>${esc(W.no)}</option></select></label>
+  <label id="guests">${esc(W.guests)}<input name="guests" type="number" inputmode="numeric" min="1" max="20" value="2" required></label>
+  <button class="btn">${esc(W.send)}</button></form>`;
+
+const blocks = [
+  block(W.countdown, count),
+  block(W.functions, functions),
+  block(W.story, p("", DATA.story)),
+  block(W.photos, photos),
+  block(W.venue, venue),
+  block(W.notes, DATA.notes.map(n => p("gap", n)).join("")),
+  block(W.rsvp, rsvp)
+].filter(Boolean);
+
+$("sheet").innerHTML = `<svg class="arch" viewBox="0 0 400 92" aria-hidden="true"><path fill="#fbf1e2" d="M0 92V78C34 78 58 70 66 52C92 56 112 46 122 28C152 34 184 24 200 0C216 24 248 34 278 28C288 46 308 56 334 52C342 70 366 78 400 78V92Z"/></svg>
+  <div class="paper">${blocks.join(toran)}</div>
+  <footer class="end">${names}<div class="gap"></div>${p("big", longDay(DATA.date))}${p("small gap", DATA.closing)}${p("small gap", DATA.hashtag)}</footer>`;
+
+if (count) {
+  const tick = () => {
+    const s = Math.max(0, Math.floor((wedAt - Date.now()) / 1000));
+    Object.entries({ days: Math.floor(s / 86400), hours: Math.floor(s / 3600) % 24, minutes: Math.floor(s / 60) % 60, seconds: s % 60 }).forEach(([k, n]) => { $("c-" + k).textContent = n; });
+  };
+  tick(); setInterval(tick, 1000);
+}
+if (rsvp) {
+  const f = $("rsvp"), coming = () => f.answer.selectedIndex === 0;
+  f.answer.onchange = () => { $("guests").hidden = !coming(); $("guests").style.display = coming() ? "" : "none"; f.guests.disabled = !coming(); };
+  f.onsubmit = e => {
+    e.preventDefault();
+    const text = [both, `${W.yourName}: ${f.name.value.trim()}`, f.answer.value, coming() && `${W.guests}: ${f.guests.value}`].filter(Boolean).join("\n");
+    location.href = `https://wa.me/${DATA.rsvp.whatsapp.replace(/\D/g, "")}?text=${encodeURIComponent(text)}`;
+  };
+}
+ScrollTrigger.refresh();
+}
+</script>
+</body>
+</html>
