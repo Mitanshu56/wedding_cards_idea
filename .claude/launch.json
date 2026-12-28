@@ -6,10 +6,7 @@
       "runtimeExecutable": "npm",
       "runtimeArgs": [
         "run",
-        "dev",
-        "--",
-        "--port",
-        "3007"
+        "dev"
       ],
       "port": 3007
     },
@@ -26,20 +23,6 @@
         "film-invitation"
       ],
       "port": 3009
-    },
-    {
-      "name": "royal-invitation",
-      "runtimeExecutable": "python3",
-      "runtimeArgs": [
-        "-m",
-        "http.server",
-        "3011",
-        "--bind",
-        "127.0.0.1",
-        "--directory",
-        "public/royal-invitation"
-      ],
-      "port": 3011
     }
   ]
 }

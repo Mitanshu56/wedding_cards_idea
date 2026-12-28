@@ -1,4 +1,4 @@
-/** Renders public/royal-invitation/art in every size. Run with: npm run art:royal */
+/** Renders public/royal-invitation/art in every size. Run with: npm run art */
 import { mkdir } from 'node:fs/promises'
 import sharp from 'sharp'
 import * as photos from './photos.mjs'
